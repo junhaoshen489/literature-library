@@ -1384,5 +1384,66 @@
         ]
       }
     ]
+  },
+  {
+    "id": "2026-11-29-oxygen-deficiency-ncm811",
+    "recommendedOn": "2026-11-29",
+    "title": "Impact of Oxygen Deficiency on Structural and Electrochemical Properties of Single-Crystalline LiNi0.8Co0.1Mn0.1O2 (NCM 811)",
+    "authors": "David Henseler, Shamail Ahmed, Till Fuchs, Steffen Schröder, Yuya Hattori, Masataka Yoshimoto, Takashi Nakamura, Kerstin Volz, Anja Henss, Kilian Vettori, Jürgen Janek",
+    "published": "2026-11-05",
+    "journal": "ACS Electrochemistry (2026)",
+    "doi": "10.1021/acselectrochem.6c00370",
+    "summary": "作者用高温库仑滴定调节单晶 NCM811 的氧缺失程度，发现氧缺失增加伴随容量、循环保持率和倍率性能下降，以及内部孔洞、阳离子反位等结构变化。",
+    "sections": [
+      {
+        "heading": "论文基本信息",
+        "body": [
+          "题目：Impact of Oxygen Deficiency on Structural and Electrochemical Properties of Single-Crystalline LiNi₀.₈Co₀.₁Mn₀.₁O₂ (NCM 811)。",
+          "作者：David Henseler、Shamail Ahmed、Till Fuchs、Steffen Schröder、Yuya Hattori、Masataka Yoshimoto、Takashi Nakamura、Kerstin Volz、Anja Henss、Kilian Vettori、Jürgen Janek。",
+          "期刊：ACS Electrochemistry；在线发表：2026 年 11 月 5 日；DOI：10.1021/acselectrochem.6c00370。",
+          "对象：单晶富镍层状氧化物 NCM811，通过高温库仑滴定设定 1、2 和 5 mol% 氧缺失并与原始材料比较。"
+        ]
+      },
+      {
+        "heading": "核心创新",
+        "body": [
+          "以库仑滴定控制合成后氧抽取量，在同一材料体系内系统比较不同氧缺失程度，而不是仅凭合成气氛推测氧含量变化。",
+          "结合截面显微成像、衍射、电子显微镜和电化学测试，关联氧缺失、孔洞、反位缺陷及锂传输。",
+          "论文明确区分总体氧缺失与特定晶格位置上的氧空位：前者并不自动证明后者。"
+        ]
+      },
+      {
+        "heading": "关键结论",
+        "body": [
+          "随氧缺失增加，首圈放电容量、容量保持率和倍率性能总体下降；作者认为传输变慢、Li/Ni 反位、孔洞及其他缺陷共同参与退化。",
+          "截面观察显示缺氧样品内部形成孔洞并随缺失程度增加而长大；5 mol% 样品检测到岩盐型相，较低缺失程度下未检出同类相。",
+          "作者指出原始对照未经历相同热处理及后处理，且滴定后的氧缺失未通过独立方法复核；因此不能把所有差异无条件归因于氧缺失本身。"
+        ]
+      },
+      {
+        "heading": "为什么值得读",
+        "body": [
+          "富镍正极的氧化气氛、表面缺陷与性能高度相关；这项研究展示了定量控制氧含量和检查颗粒内部结构的重要性。",
+          "它也为前述富锂正极氧空位设计提供对照：不同组成、缺陷分布和处理条件下，氧缺失的影响不能简单类推。"
+        ]
+      },
+      {
+        "heading": "后续启发",
+        "body": [
+          "合成工艺应同时监测氧分压、材料氧含量和颗粒内部孔隙，而不只依赖表面表征。",
+          "可加入经历相同热历程但不抽氧的空白对照，并用独立定量方法验证氧含量，以分离热处理与氧缺失效应。",
+          "应进一步区分表面局域缺陷与体相氧缺失，研究各自对界面稳定和锂扩散的影响。"
+        ]
+      },
+      {
+        "heading": "值得思考的问题",
+        "body": [
+          "氧缺失引起的孔洞、岩盐型相和 Li/Ni 反位中，哪一因素最先限制锂传输？",
+          "如果采用完全匹配热历程的对照，观察到的性能差异会改变多少？",
+          "局域表面氧缺陷和均匀体相氧缺失在富镍正极中能否产生相反效果？",
+          "如何在工业烧结中以可接受的成本在线监测颗粒内部氧含量与孔洞？"
+        ]
+      }
+    ]
   }
 ]
