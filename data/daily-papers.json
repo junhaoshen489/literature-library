@@ -1445,5 +1445,65 @@
         ]
       }
     ]
+  },
+  {
+    "id": "2026-11-30-ta-lnio2-microstructure",
+    "recommendedOn": "2026-11-30",
+    "title": "High-Performance LiNiO2 Cathodes through Microstructural Engineering",
+    "authors": "Seong-Eun Park, Nam-Yung Park, Hyeon-Sik Kim, Namjun Cho, Jae-Min Kim, Geon-Tae Park, Jinyong Kim, Yang-Kook Sun",
+    "published": "2026-10-23",
+    "journal": "ACS Energy Letters, 11(11), 7685–7693",
+    "doi": "10.1021/acsenergylett.6c02808",
+    "summary": "作者通过两步煅烧将锂化与引入钽分开，形成径向排列的纳米一次颗粒和富钽晶界相，以缓解 LiNiO₂ 正极的应变与微裂纹，并测试锂金属软包电池的动态负载表现。",
+    "sections": [
+      {
+        "heading": "论文基本信息",
+        "body": [
+          "题目：High-Performance LiNiO₂ Cathodes through Microstructural Engineering。",
+          "作者：Seong-Eun Park、Nam-Yung Park、Hyeon-Sik Kim、Namjun Cho、Jae-Min Kim、Geon-Tae Park、Jinyong Kim、Yang-Kook Sun。",
+          "期刊：ACS Energy Letters，2026，11(11)，7685–7693；文章页在线发表：2026 年 10 月 23 日；DOI：10.1021/acsenergylett.6c02808。",
+          "对象：两步煅烧引入钽的 LiNiO₂ 正极及 LiNiO₂/锂金属软包电池。"
+        ]
+      },
+      {
+        "heading": "核心创新",
+        "body": [
+          "将锂化与钽引入分为两个煅烧步骤，促进富钽相在晶界偏聚，构建径向排列的纳米一次颗粒。",
+          "同时观察层状—岩盐纳米多相与充电时类尖晶石状态之间的可逆演变；作者认为该结构可能有助于稳定性与锂传输。",
+          "将颗粒形貌、应力模拟和结构表征与动态负载软包测试结合。"
+        ]
+      },
+      {
+        "heading": "关键结论",
+        "body": [
+          "优化材料的径向一次颗粒结构可缓解应变并抑制微裂纹；论文报告其容量为 252.7 mAh/g，100 次循环后容量保持率为 88.4%。",
+          "层状—岩盐多相在充电时可转变为层状—类尖晶石状态；其对稳定性和传输的贡献属于作者提出的可能解释，不应当作已独立证明的唯一原因。",
+          "LiNiO₂/锂金属软包电池在模拟电动垂直起降飞行器动态负载下保持稳定电压曲线；该测试不等同于石墨负极商用锂离子全电池寿命验证。"
+        ]
+      },
+      {
+        "heading": "为什么值得读",
+        "body": [
+          "LiNiO₂ 容量高，但高脱锂状态易产生结构应变和微裂纹；该研究用工艺与颗粒工程同时处理这些问题。",
+          "它与 11 月 26 日归档的多元素掺杂 LiNiO₂ 论文形成互补：两者分别突出微结构设计与多元素掺杂。"
+        ]
+      },
+      {
+        "heading": "后续启发",
+        "body": [
+          "研究高镍正极时应同时分析一次颗粒取向、晶界化学和相演变，而不只比较平均组成。",
+          "可进一步在石墨负极、高面载量、有限电解液和实际温度条件下检验循环寿命，并核算钽用量与工艺成本。"
+        ]
+      },
+      {
+        "heading": "值得思考的问题",
+        "body": [
+          "富钽晶界相与径向一次颗粒各自对抑制裂纹的贡献如何通过独立对照分离？",
+          "层状—岩盐和类尖晶石之间的转变在长期循环、高电压下能否维持可逆？",
+          "钽分布与径向形貌在大批量两步煅烧中能否均匀复现？",
+          "动态负载下的电压稳定性是否能在石墨负极全电池和更长循环中保持？"
+        ]
+      }
+    ]
   }
 ]
