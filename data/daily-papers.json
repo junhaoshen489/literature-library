@@ -1505,5 +1505,65 @@
         ]
       }
     ]
+  },
+  {
+    "id": "2026-12-05-boron-oxygen-redox",
+    "recommendedOn": "2026-12-05",
+    "title": "Covalent Boron–Oxygen Bond Stabilizes Anion Redox for Lithium-Rich Manganese-Based Layered Oxide Cathodes",
+    "authors": "Tingting Li, Yaqi Liao, Han Liu, Wei Wang, Xingjun Li, Liuqi Wang, Haijin Ji, Wei Liu, Yang Ren, Qi Liu",
+    "published": "2026-04-01",
+    "journal": "ACS Nano, 20(14), 11074–11087",
+    "doi": "10.1021/acsnano.5c20939",
+    "summary": "作者使用一步硼酸处理，在富锂锰基层状正极中引入硼酸盐物种，同时形成非晶硼酸锂表层，以改善氧氧化还原可逆性和界面稳定性。",
+    "sections": [
+      {
+        "heading": "论文基本信息",
+        "body": [
+          "题目：Covalent Boron–Oxygen Bond Stabilizes Anion Redox for Lithium-Rich Manganese-Based Layered Oxide Cathodes。",
+          "作者：Tingting Li、Yaqi Liao、Han Liu、Wei Wang、Xingjun Li、Liuqi Wang、Haijin Ji、Wei Liu、Yang Ren、Qi Liu。",
+          "期刊：ACS Nano，2026，20(14)，11074–11087；在线发表：2026 年 4 月 1 日；DOI：10.1021/acsnano.5c20939。",
+          "研究对象：硼处理的富锂锰基层状氧化物正极；作者同时研究体相氧氧化还原与正极表面界面。"
+        ]
+      },
+      {
+        "heading": "核心创新",
+        "body": [
+          "采用一步硼酸处理，在材料内引入 BO₃/BO₄ 硼酸盐物种，同时构筑非晶硼酸锂表层。",
+          "作者提出 B–O 键调节 Mn–O 共价性、改善氧氧化还原可逆性；表面层则有助于稳定正极—电解液界面。",
+          "研究将晶格成键调控与表面保护耦合，针对富锂材料的氧释放、电压衰减和结构退化。"
+        ]
+      },
+      {
+        "heading": "关键结论",
+        "body": [
+          "处理后材料在 0.1 C 下报告 306 mAh/g 比容量，1 C 循环 400 次后保持初始容量的 86.3%，并报告每圈约 0.9 mV 电压衰减；比较时须结合论文电压窗口和测试条件。",
+          "作者将性能改善归因于 B–O 成键调节氧氧化还原及硼酸锂表层稳定界面的协同作用。由于处理同时改变体相和表面，两项贡献的独立大小仍需进一步拆分。",
+          "论文称该工艺具有规模化潜力，但实验结果本身不等于已完成产业化验证。"
+        ]
+      },
+      {
+        "heading": "为什么值得读",
+        "body": [
+          "富锂正极具有较高容量潜力，但氧氧化还原可能伴随不可逆氧损失和电压衰减；这篇文章提供同时设计体相和界面的实例。",
+          "可结合 11 月 20 日归档的配体空穴研究，比较改变局域成键与调控氧化还原态这两种思路。"
+        ]
+      },
+      {
+        "heading": "后续启发",
+        "body": [
+          "通过仅掺硼、仅表面包覆以及两者结合的对照，可量化不同改性机制的贡献。",
+          "后续应考察高面载量、有限电解液与全电池条件下的气体释放、能量保持率及长期稳定性。"
+        ]
+      },
+      {
+        "heading": "值得思考的问题",
+        "body": [
+          "B–O 结构位点和表面硼酸锂层分别对电压保持与氧释放有多大贡献？",
+          "硼含量、处理温度和表面层厚度如何影响锂离子传输与首次效率？",
+          "循环后硼物种的位置和化学状态是否稳定？",
+          "在石墨全电池中，这种改性能否保持优势并控制正负极串扰？"
+        ]
+      }
+    ]
   }
 ]
