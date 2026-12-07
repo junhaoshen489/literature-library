@@ -1565,5 +1565,64 @@
         ]
       }
     ]
+  },
+  {
+    "id": "2026-12-07-la2o3-high-voltage-lco",
+    "recommendedOn": "2026-12-07",
+    "title": "Conformal La2O3 Interphase Regulates CEI Formation and Buffers Lattice Strain in 4.6 V LiCoO2 Cathodes",
+    "authors": "Enhao Liu, Ping Wang, Peng Liu, Yunxin Guo, Yuanfei Wang, Cong Peng, Yu Li, Wei Feng",
+    "published": "2026-11-19",
+    "journal": "ACS Applied Materials & Interfaces, 18(47), 65483–65496",
+    "doi": "10.1021/acsami.6c19526",
+    "summary": "作者在钴酸锂表面构筑纳米 La₂O₃ 界面层，研究其对高电压下电解液副反应、界面膜形成与晶格应变的影响，并结合原位表征与计算分析循环稳定性。",
+    "sections": [
+      {
+        "heading": "论文基本信息",
+        "body": [
+          "题目：Conformal La₂O₃ Interphase Regulates CEI Formation and Buffers Lattice Strain in 4.6 V LiCoO₂ Cathodes。",
+          "作者：Enhao Liu、Ping Wang、Peng Liu、Yunxin Guo、Yuanfei Wang、Cong Peng、Yu Li、Wei Feng。",
+          "期刊：ACS Applied Materials & Interfaces，2026，18(47)，65483–65496；在线发表：2026 年 11 月 19 日；DOI：10.1021/acsami.6c19526。",
+          "研究对象为 4.6 V 截止条件下的钴酸锂正极及其 La₂O₃ 界面层。"
+        ]
+      },
+      {
+        "heading": "核心创新",
+        "body": [
+          "构筑贴合钴酸锂表面的纳米 La₂O₃ 界面层，同时针对电解液分解、钴溶出与晶格应变开展设计。",
+          "将原位 XRD、循环后界面表征与密度泛函理论、有限元模拟结合，分析界面化学和电化学机械响应。"
+        ]
+      },
+      {
+        "heading": "关键结论",
+        "body": [
+          "作者报告界面层有助于中和电解液分解产生的 HF、抑制钴溶出，循环后形成更薄且均匀的正极电解液界面膜。",
+          "原位 XRD 显示嵌脱锂过程中各向异性晶格波动减轻；模拟给出的锂扩散势垒降低属于计算结果，依赖模型假设。",
+          "作者报告改性材料在 0.1 C 下初始充电容量为 233.45 mAh/g，并在 4.6 V 截止、0.5 C 循环 300 次后保持 77% 容量；该初始数据是充电容量，不能直接当作放电容量。"
+        ]
+      },
+      {
+        "heading": "为什么值得读",
+        "body": [
+          "提升钴酸锂充电上限会同时增加界面副反应与结构退化风险；这篇研究提供将化学保护和应变缓解结合的案例。",
+          "论文把实验观察与理论模拟并列，适合练习区分直接证据、模型预测及作者对协同机制的解释。"
+        ]
+      },
+      {
+        "heading": "后续启发",
+        "body": [
+          "可通过仅调节界面化学、仅改变机械约束的对照，进一步区分抗 HF、降低钴溶出和缓冲应变的贡献。",
+          "还需检验高面载量、石墨负极全电池、有限电解液与高温储存条件，以及界面层的工艺成本。"
+        ]
+      },
+      {
+        "heading": "值得思考的问题",
+        "body": [
+          "La₂O₃ 层在含水痕量和含氟电解液中的长期反应产物是什么？",
+          "界面层厚度和均匀性如何平衡化学保护与锂离子传输？",
+          "原位晶格变化减轻是否与减少钴溶出之间存在可分辨的因果联系？",
+          "在石墨全电池中，容量保持和能量保持是否能同步改善？"
+        ]
+      }
+    ]
   }
 ]
