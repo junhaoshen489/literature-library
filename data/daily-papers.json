@@ -1624,5 +1624,64 @@
         ]
       }
     ]
+  },
+  {
+    "id": "2026-12-08-nanorod-high-nickel-reversibility",
+    "recommendedOn": "2026-12-08",
+    "title": "Enhancing cycling stability by promoting high-voltage structural reversibility in high-nickel positive electrode materials",
+    "authors": "Hekang Zhu, Chris W. Cook, Zhenjiang Yu 等",
+    "published": "2026-09-26",
+    "journal": "Nature Communications (2026)",
+    "doi": "10.1038/s41467-026-78069-9",
+    "summary": "研究比较纳米棒与微晶高镍正极，发现纳米棒形貌有利于高电压 H2–H3 相变后的结构恢复，为改善高镍正极循环稳定性提供思路。",
+    "sections": [
+      {
+        "heading": "论文基本信息",
+        "body": [
+          "题目：Enhancing cycling stability by promoting high-voltage structural reversibility in high-nickel positive electrode materials。",
+          "作者：Hekang Zhu、Chris W. Cook、Zhenjiang Yu 等；通讯作者 Xiao Hua 等。",
+          "期刊：Nature Communications；发表：2026 年 9 月 26 日；DOI：10.1038/s41467-026-78069-9。",
+          "对象：包括 LiNiO₂ 在内的高镍层状氧化物正极，比较纳米棒与微晶结构。"
+        ]
+      },
+      {
+        "heading": "核心创新",
+        "body": [
+          "研究关注高电压相变之后能否恢复原有结构，而不仅着眼于避免 H3 相形成。",
+          "通过不同镍含量、晶粒尺度及电压窗口的对照，研究纳米棒结构对体相相变可逆性的影响。"
+        ]
+      },
+      {
+        "heading": "关键结论",
+        "body": [
+          "纳米棒材料相较微晶对照在高电压下更稳定，研究测试的上限达到 4.95 V；这一结果依赖具体材料和电池条件。",
+          "作者认为纳米棒能够容纳 H2/H3 界面锂层较大晶格失配，从而促进放电时 H3 向 H2 恢复。",
+          "该形貌并未改变材料固有相变路径，而是提高其可逆性；作者将体相结构恢复视为改善循环表现的关键因素。"
+        ]
+      },
+      {
+        "heading": "为什么值得读",
+        "body": [
+          "高镍材料的高电压退化不只是颗粒外部裂纹或表面重构问题，体相相变恢复同样值得关注。",
+          "该研究为此前归档的 LiNiO₂ 掺杂和颗粒工程论文提供了相变可逆性的互补视角。"
+        ]
+      },
+      {
+        "heading": "后续启发",
+        "body": [
+          "可将原位相变可逆性、局域应力与循环容量共同作为评估形貌设计的指标。",
+          "应进一步考察纳米棒的压实密度、表面积、副反应及大规模合成成本，验证其在高载量石墨全电池中的实际优势。"
+        ]
+      },
+      {
+        "heading": "值得思考的问题",
+        "body": [
+          "纳米棒的尺寸、长径比和取向如何影响 H2/H3 界面失配？",
+          "体相相变恢复与表面副反应各自对长期容量损失有多大贡献？",
+          "更高表面积带来的副反应能否抵消纳米结构的稳定性收益？",
+          "高压电解液与石墨全电池条件下，纳米棒结构是否仍能保持优势？"
+        ]
+      }
+    ]
   }
 ]
