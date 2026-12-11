@@ -1683,5 +1683,63 @@
         ]
       }
     ]
+  },
+  {
+    "id": "2026-12-11-licoo2-facet-reconstruction",
+    "recommendedOn": "2026-12-11",
+    "title": "Selective Facet Growth and Surface Reconstruction Achieving Structure-Robust High-Voltage LiCoO2",
+    "authors": "Zhenjie Zhang, Yixin Li, Chu Zhang, Xi Shen, Yuan Liu, Weiping Li, Xiaoyun Li, Zhiwei Hu, Wei-Hsiang Huang, Jin-Ming Chen, Yong-sheng Hu, Yurui Gao, Xuefeng Wang, Richeng Yu, Zhaoxiang Wang, Liquan Chen",
+    "published": "2026-04-21",
+    "journal": "ACS Nano, 20(17), 12990–13000",
+    "doi": "10.1021/acsnano.5c22580",
+    "summary": "作者通过氯化锂熔盐处理调节钴酸锂晶面生长及表面重构，以稳定高电压下的表面结构和锂离子扩散通道。",
+    "sections": [
+      {
+        "heading": "论文基本信息",
+        "body": [
+          "题目：Selective Facet Growth and Surface Reconstruction Achieving Structure-Robust High-Voltage LiCoO₂。",
+          "作者：Zhenjie Zhang、Yixin Li、Chu Zhang 等。",
+          "期刊：ACS Nano，2026，20(17)，12990–13000；在线发表：2026 年 4 月 21 日；DOI：10.1021/acsnano.5c22580。",
+          "研究对象：高电压钴酸锂锂离子电池正极。"
+        ]
+      },
+      {
+        "heading": "核心创新",
+        "body": [
+          "采用 LiCl 熔盐处理，同时调控晶面选择性生长和表面重构。",
+          "结合选择性生长的低活性 (003) 晶面与岩盐相钝化的 (010) 晶面，探索高电压表面稳定策略。"
+        ]
+      },
+      {
+        "heading": "关键结论",
+        "body": [
+          "作者报告该表面结构有助于抑制表面氧损失和结构退化，并在最高 4.6 V 测试条件下稳定锂离子扩散通道。",
+          "晶面形貌和表面重构共同变化，因此应谨慎区分二者各自的贡献。"
+        ]
+      },
+      {
+        "heading": "为什么值得读",
+        "body": [
+          "高压钴酸锂的表面结构变化可能向体相传播，影响传输；本文将晶面与表面相设计结合。",
+          "可与此前归档的 La₂O₃ 界面层论文比较：一个侧重晶面与重构，另一个强调功能界面层。"
+        ]
+      },
+      {
+        "heading": "后续启发",
+        "body": [
+          "应分别设计晶面比例和表面岩盐相厚度的对照，量化稳定性与传输之间的取舍。",
+          "在高面载量和石墨全电池中评估熔盐残留、工艺成本和长循环稳定性。"
+        ]
+      },
+      {
+        "heading": "值得思考的问题",
+        "body": [
+          "晶面选择性生长与表面钝化对循环表现各有多大贡献？",
+          "岩盐层的厚度及连续性如何影响锂离子传输？",
+          "熔盐处理后的氯残留是否影响界面和生产成本？",
+          "实验室获得的晶面分布能否在规模化颗粒中复现？"
+        ]
+      }
+    ]
   }
 ]
