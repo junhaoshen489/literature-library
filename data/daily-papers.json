@@ -1741,5 +1741,64 @@
         ]
       }
     ]
+  },
+  {
+    "id": "2026-12-15-coherent-twins-thick-electrodes",
+    "recommendedOn": "2026-12-15",
+    "title": "Coherent twins for manufacturing thick lithium-rich battery positive electrodes",
+    "authors": "Guiyang Gao, Jiantao Li, Yuanyuan Liu, Mengjian Fan, Hualong Wu, Saichao Li, Xiaolong Zha, Guiyan Zang, Guanyi Wang, Yang Ren, Laisen Wang, Jie Lin, Kai Zhang, Jun Chen, Dong-Liang Peng, Qingshui Xie",
+    "published": "2026-07-10",
+    "journal": "Nature Nanotechnology, 21, 1145–1153",
+    "doi": "10.1038/s41565-026-02221-1",
+    "summary": "作者在富锂层状氧化物中引入共格孪晶界，以构建准三维锂离子扩散路径，并在高载量厚正极及安时级软包电池中验证性能。",
+    "sections": [
+      {
+        "heading": "论文基本信息",
+        "body": [
+          "题目：Coherent twins for manufacturing thick lithium-rich battery positive electrodes。",
+          "作者：Guiyang Gao、Jiantao Li、Yuanyuan Liu 等。",
+          "期刊：Nature Nanotechnology，2026，21，1145–1153；在线发表：2026 年 7 月 10 日；DOI：10.1038/s41565-026-02221-1。",
+          "研究对象：引入共格孪晶界的富锂层状氧化物正极及厚电极软包电池。"
+        ]
+      },
+      {
+        "heading": "核心创新",
+        "body": [
+          "通过晶体生长调控引入共格孪晶界，构建超出传统二维层内通道的准三维锂离子扩散路径。",
+          "将纳米尺度离子传输与厚电极中反应不均匀问题相联系，并采用安时级软包电池验证。"
+        ]
+      },
+      {
+        "heading": "关键结论",
+        "body": [
+          "作者报告孪晶界有助于加速锂离子传输并减轻反应不均匀。",
+          "1.05 Ah 软包电池在正极载量 33.6 mg/cm²、30 °C 和 100 mA/g 条件下，100 次循环后放电比容量保持率为 88.5%。",
+          "论文报告的温度适应范围为 −15 至 55 °C；不同温度下的具体测试条件与性能应查阅原文。"
+        ]
+      },
+      {
+        "heading": "为什么值得读",
+        "body": [
+          "富锂材料的高比容量要转化为实际电池能量，需要解决厚电极中传输和反应不均匀问题。",
+          "这项研究将晶体缺陷设计与高载量软包演示结合，便于连接材料机制和电极工程。"
+        ]
+      },
+      {
+        "heading": "后续启发",
+        "body": [
+          "可比较不同孪晶界密度下的体相扩散、界面反应和机械稳定性，寻找有效窗口。",
+          "实用化评估应同时关注压实密度、首圈效率、电压衰减、能量保持率和制造成本。"
+        ]
+      },
+      {
+        "heading": "值得思考的问题",
+        "body": [
+          "孪晶界的扩散优势如何与颗粒尺寸和电极孔隙传输相互作用？",
+          "循环过程中孪晶界是否保持稳定，是否引入新的副反应？",
+          "更高载量及更低电解液用量下，软包电池的能量保持是否仍有优势？",
+          "晶体生长条件能否稳定地大批量控制孪晶界密度？"
+        ]
+      }
+    ]
   }
 ]
