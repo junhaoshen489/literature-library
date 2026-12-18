@@ -1800,5 +1800,64 @@
         ]
       }
     ]
+  },
+  {
+    "id": "2026-12-18-taylor-vortex-lmr-synthesis",
+    "recommendedOn": "2026-12-18",
+    "title": "Holistic Process Development of Lithium–Manganese-Rich Layered Oxides by Hydroxide Coprecipitation Using Taylor Vortex Reactors",
+    "authors": "Mateusz Zuba, Carrie Siu, Jason Aranda, Krzysztof Z. Pupek, Sahar Vahabzadeh, Ozgenur Kahvecioglu",
+    "published": "2026-11-03",
+    "journal": "ACS Applied Energy Materials, 9(22), 14906–14917",
+    "doi": "10.1021/acsaem.6c02142",
+    "summary": "研究将泰勒涡流反应器连续共沉淀与固相锂化结合，比较前驱体工艺、锂源和煅烧程序如何影响富锂锰基层状正极的结构与性能。",
+    "sections": [
+      {
+        "heading": "论文基本信息",
+        "body": [
+          "题目：Holistic Process Development of Lithium–Manganese-Rich Layered Oxides by Hydroxide Coprecipitation Using Taylor Vortex Reactors。",
+          "作者：Mateusz Zuba、Carrie Siu、Jason Aranda、Krzysztof Z. Pupek、Sahar Vahabzadeh、Ozgenur Kahvecioglu。",
+          "期刊：ACS Applied Energy Materials，2026，9(22)，14906–14917；在线发表：2026 年 11 月 3 日；DOI：10.1021/acsaem.6c02142。",
+          "对象：连续共沉淀制备的富锂锰基层状氧化物正极。"
+        ]
+      },
+      {
+        "heading": "核心创新",
+        "body": [
+          "使用泰勒涡流反应器连续制备富锰氢氧化物前驱体，并系统衔接共沉淀与固相锂化。",
+          "结合原位 X 射线衍射和吸收谱比较 LiOH 与 Li₂CO₃ 的锂化路径，建立工艺、结构及电化学性能之间的联系。"
+        ]
+      },
+      {
+        "heading": "关键结论",
+        "body": [
+          "pH 和氨浓度调节过饱和度及一次颗粒生长，有助于形成球形、高密度前驱体。",
+          "两步煅烧相较所研究的一步方案改善电化学表现；LiOH 路线首圈放电容量最高约 240 mAh/g，且阻抗增长较低。",
+          "作者观察到 LiOH 经类尖晶石中间相较早锂化，而 Li₂CO₃ 路线先形成缺锂相；具体结果取决于所研究的工艺条件。"
+        ]
+      },
+      {
+        "heading": "为什么值得读",
+        "body": [
+          "富锂锰基正极的实验室容量难以直接转化为稳定制造；这项研究将连续前驱体制备与煅烧机制放在同一框架中。",
+          "原位多技术联合能够帮助理解不同锂源为何导致不同的材料均匀性与性能。"
+        ]
+      },
+      {
+        "heading": "后续启发",
+        "body": [
+          "工艺优化应同时考虑前驱体粒径、堆积密度、锂化均匀性以及循环中阻抗增长。",
+          "进一步放大时需要评估连续运行稳定性、氨回收、能耗、批次一致性及全电池表现；论文提出可扩展框架，并不等同于工业验证。"
+        ]
+      },
+      {
+        "heading": "值得思考的问题",
+        "body": [
+          "pH 与氨浓度的变化分别通过哪些机制影响一次颗粒生长？",
+          "两种锂源的反应路径差异在其他富锂配方中是否仍成立？",
+          "两步煅烧的性能收益能否抵消额外能耗与生产周期？",
+          "放大反应器后如何保持混合、成核和颗粒分布的一致性？"
+        ]
+      }
+    ]
   }
 ]
