@@ -1859,5 +1859,64 @@
         ]
       }
     ]
+  },
+  {
+    "id": "2026-12-24-solid-state-particle-size-lmr",
+    "recommendedOn": "2026-12-24",
+    "title": "Overcoming size effects in all-solid-state batteries with micron-sized single-crystal Li-rich Mn-based oxide positive electrodes",
+    "authors": "Ximing Geng, Jiayi Wang, Xiaoping Hu, Yulong Zhu, Yixin Chen, Pengyu Li, Jiahui Yang, Jiaxin Zhao, Xiangyu Wen, Jingyu Lu, Changtai Zhao, Yi Pei, Lijie Ci, Deping Li",
+    "published": "2026-12-14",
+    "journal": "Nature Communications (2026), Article in Press",
+    "doi": "10.1038/s41467-026-80201-8",
+    "summary": "研究比较全固态复合正极中纳米与微米级单晶富锂锰基氧化物，提出较大颗粒有利于形成连续离子传输路径并促进阴离子氧化还原。",
+    "sections": [
+      {
+        "heading": "论文基本信息",
+        "body": [
+          "题目：Overcoming size effects in all-solid-state batteries with micron-sized single-crystal Li-rich Mn-based oxide positive electrodes。",
+          "作者：Ximing Geng、Jiayi Wang、Xiaoping Hu 等。",
+          "期刊：Nature Communications；在线发表：2026 年 12 月 14 日；DOI：10.1038/s41467-026-80201-8。",
+          "论文为已接受的提前发表版本，研究全固态电池中的单晶富锂锰基氧化物正极。"
+        ]
+      },
+      {
+        "heading": "核心创新",
+        "body": [
+          "比较约 0.2 μm 和 1 μm 单晶正极颗粒在固态复合电极中的表现，研究粒径对阴离子氧化还原和复合电极传输网络的影响。",
+          "作者提出微米颗粒能够构建连续、长程的离子传输路径；这一解释与具体固态电解质及复合结构相关。"
+        ]
+      },
+      {
+        "heading": "关键结论",
+        "body": [
+          "在所研究的全固态体系中，微米级颗粒表现优于纳米级颗粒，并有助于激活阴离子氧化还原。",
+          "在 30 °C、10 mA/g、活性物质占 80 wt%、载量 15.9 mg/cm² 条件下，优化电极放电容量为 200.2 mAh/g。",
+          "作者报告电池在 −20 至 60 °C 均可运行；不同温度下的具体容量与测试条件应查看论文。"
+        ]
+      },
+      {
+        "heading": "为什么值得读",
+        "body": [
+          "这篇研究提醒我们，缩短颗粒内扩散距离与建立复合电极中的长程传输网络之间存在权衡。",
+          "其固态电池结论不能不加条件地推广到液态电解液正极，适合对照两类体系的传输机制。"
+        ]
+      },
+      {
+        "heading": "后续启发",
+        "body": [
+          "可进一步研究粒径分布、固态电解质比例、接触压力与颗粒连通性的协同影响。",
+          "除初始容量外，还应比较长循环电压衰减、界面副反应和电池层级能量密度。"
+        ]
+      },
+      {
+        "heading": "值得思考的问题",
+        "body": [
+          "1 μm 是否为该体系最优粒径，最佳值如何随固态电解质和压力改变？",
+          "如何独立验证长程传输路径对容量提升的贡献？",
+          "高载量和低压力条件下颗粒接触能否长期保持？",
+          "粒径改变是否同时影响表面化学或电极孔隙结构？"
+        ]
+      }
+    ]
   }
 ]
