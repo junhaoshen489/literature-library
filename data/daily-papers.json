@@ -1918,5 +1918,64 @@
         ]
       }
     ]
+  },
+  {
+    "id": "2026-12-29-spin-state-lithium-rich",
+    "recommendedOn": "2026-12-29",
+    "title": "Superlattice Disordering and Spin-State Regulation Enables Mitigation of Transition Metal Migration for Voltage-Stable Layered Lithium-Rich Oxide Cathodes",
+    "authors": "Xinyu Zhu, Yongjian Li 等",
+    "published": "2026-12-21",
+    "journal": "Journal of the American Chemical Society (2026)",
+    "doi": "10.1021/jacs.6c20135",
+    "summary": "作者通过调节 Mn³⁺ 自旋态并破坏 LiMn₆ 超晶格短程有序，研究抑制过渡金属迁移与富锂层状氧化物电压衰减的途径。",
+    "sections": [
+      {
+        "heading": "论文基本信息",
+        "body": [
+          "题目：Superlattice Disordering and Spin-State Regulation Enables Mitigation of Transition Metal Migration for Voltage-Stable Layered Lithium-Rich Oxide Cathodes。",
+          "作者：Xinyu Zhu、Yongjian Li 等；通讯作者包括 Yuefeng Su、Wang Hay Kan、Jing Zhang 和 Ning Li。",
+          "期刊：Journal of the American Chemical Society；在线发表：2026 年 12 月 21 日；DOI：10.1021/jacs.6c20135。",
+          "研究对象为富锂层状氧化物正极；卷期页码以出版商后续正式刊期为准。"
+        ]
+      },
+      {
+        "heading": "核心创新",
+        "body": [
+          "同时调节 Mn³⁺ 自旋态和 LiMn₆ 超晶格的局域有序，以减弱 Jahn–Teller 畸变及过渡金属迁移。",
+          "结合中子衍射、原子对分布函数和电子显微镜分析短程有序，再以高能量分辨 X 射线吸收与发射谱研究自旋态。"
+        ]
+      },
+      {
+        "heading": "关键结论",
+        "body": [
+          "作者报告短程有序受到扰动，并观察到 Mn³⁺ 从高自旋向低自旋转变的谱学证据。",
+          "在论文测试条件下，改性材料以 1 C 循环 500 次的平均电压衰减为 0.17 mV/圈；比较此数值时需核对电压窗口、倍率与计算方式。",
+          "作者将结构演变改善与畸变减弱、迁移受抑联系起来；两种调控各自的贡献仍需对照分离。"
+        ]
+      },
+      {
+        "heading": "为什么值得读",
+        "body": [
+          "富锂正极的容量优势常伴随电压衰减；本研究把过渡金属自旋态和局域有序一起作为结构设计变量。",
+          "多种结构及谱学方法相互印证，适合学习如何将局域结构与电化学退化机制联系起来。"
+        ]
+      },
+      {
+        "heading": "后续启发",
+        "body": [
+          "可构造仅改变局域有序、仅改变自旋态及两者同时改变的对照，以检验各自贡献。",
+          "全电池验证应同时报告电压与能量保持、面载量、电解液用量及长期气体释放。"
+        ]
+      },
+      {
+        "heading": "值得思考的问题",
+        "body": [
+          "高低自旋比例如何随荷电状态和循环次数变化？",
+          "短程无序如何改变过渡金属迁移路径及氧氧化还原？",
+          "电压稳定收益在高面载量石墨全电池中能否保持？",
+          "自旋态和局域有序调控能否在低成本大规模合成中复现？"
+        ]
+      }
+    ]
   }
 ]
