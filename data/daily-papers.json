@@ -1977,5 +1977,64 @@
         ]
       }
     ]
+  },
+  {
+    "id": "2026-12-30-uniform-li-single-crystal",
+    "recommendedOn": "2026-12-30",
+    "title": "High-rate single-crystal Ni-rich positive electrodes via uniform lithium distribution for lithium-ion batteries",
+    "authors": "Huimin Yuan, Xinghui Liang, Xinyou He, Zhiming Xiao, Geon-Tae Park, Fangyong Yu, Jiexi Wang, Xing Ou, Yang-Kook Sun",
+    "published": "2026-12-18",
+    "journal": "Nature Communications (2026), Article in Press",
+    "doi": "10.1038/s41467-026-80682-7",
+    "summary": "研究以体相 Mg 和近表面 W/Mo 协同调控单晶超高镍层状正极，改善锂分布与结构稳定性，并在石墨软包全电池中检验循环性能。",
+    "sections": [
+      {
+        "heading": "论文基本信息",
+        "body": [
+          "题目：High-rate single-crystal Ni-rich positive electrodes via uniform lithium distribution for lithium-ion batteries。",
+          "作者：Huimin Yuan、Xinghui Liang、Xinyou He、Zhiming Xiao、Geon-Tae Park、Fangyong Yu、Jiexi Wang、Xing Ou、Yang-Kook Sun。",
+          "期刊：Nature Communications；发表：2026 年 12 月 18 日；DOI：10.1038/s41467-026-80682-7。",
+          "论文为提前发表版本；研究对象是镍含量大于 0.9 的单晶层状氧化物正极及石墨软包全电池。"
+        ]
+      },
+      {
+        "heading": "核心创新",
+        "body": [
+          "通过体相 Mg 调控阳离子有序结构，并在近表面引入 W/Mo，协同调整体相和界面。",
+          "将颗粒内锂分布不均、反应动力学和应力积累联系起来，针对单晶超高镍材料的速率与寿命问题。"
+        ]
+      },
+      {
+        "heading": "关键结论",
+        "body": [
+          "作者认为体相 Mg 稳定结构并促进锂通量均匀，近表面 W/Mo 有助于抑制界面结构退化。",
+          "改性材料在 5 C 下报告 172.9 mAh/g 放电容量；双层石墨软包全电池在 1 C 循环 800 次后容量保持率为 83.4%。",
+          "软包额定容量为 85.5 mAh，不能等同于商业级大容量电芯验证；测试条件及对照需结合原文。"
+        ]
+      },
+      {
+        "heading": "为什么值得读",
+        "body": [
+          "超高镍单晶材料虽然减少晶间裂纹，但颗粒内部反应不均和长距离锂扩散仍可能限制性能。",
+          "本文同时给出体相和表面调控，以及软包全电池结果，便于讨论材料机制到电极应用的联系。"
+        ]
+      },
+      {
+        "heading": "后续启发",
+        "body": [
+          "可通过仅 Mg、仅 W/Mo 和协同掺杂的独立对照分离贡献，并研究空间分布的批次稳定性。",
+          "评价实际应用还需关注高载量、低电解液量、高温储存、成本和材料可回收性。"
+        ]
+      },
+      {
+        "heading": "值得思考的问题",
+        "body": [
+          "锂分布均匀化分别受体相有序和表面反应速率影响多少？",
+          "W/Mo 浓度梯度与单晶尺寸变化如何共同影响传输与界面阻抗？",
+          "软包结果能否在更高面载量和更大容量下复现？",
+          "长期循环后掺杂元素的分布和局域结构是否保持稳定？"
+        ]
+      }
+    ]
   }
 ]
