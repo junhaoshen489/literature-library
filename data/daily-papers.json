@@ -2036,5 +2036,64 @@
         ]
       }
     ]
+  },
+  {
+    "id": "2027-01-01-amorphous-linbo-rich-oxide",
+    "recommendedOn": "2027-01-01",
+    "title": "Li−Nb−O Amorphous Surface Layer to Enhance Structural Stability and Electrochemical Performance of Li-Rich Layered Cathode Oxides",
+    "authors": "Chunqiu Shi, Haoyan Liang, Weiwei Liu, Kexin Gu, Bao Qiu, Zhaoping Liu",
+    "published": "2026-04-28",
+    "journal": "ACS Applied Energy Materials, 9(10), 6227–6239",
+    "doi": "10.1021/acsaem.6c00444",
+    "summary": "作者以液相沉积和低温退火在富锂层状正极表面构筑非晶 Li–Nb–O 层，研究其对界面副反应、锂传输与循环稳定性的影响。",
+    "sections": [
+      {
+        "heading": "论文基本信息",
+        "body": [
+          "题目：Li−Nb−O Amorphous Surface Layer to Enhance Structural Stability and Electrochemical Performance of Li-Rich Layered Cathode Oxides。",
+          "作者：Chunqiu Shi、Haoyan Liang、Weiwei Liu、Kexin Gu、Bao Qiu、Zhaoping Liu。",
+          "期刊：ACS Applied Energy Materials，2026，9(10)，6227–6239；在线发表：2026 年 4 月 28 日；DOI：10.1021/acsaem.6c00444。",
+          "研究对象：非晶 Li–Nb–O 表面改性的富锂层状氧化物正极。"
+        ]
+      },
+      {
+        "heading": "核心创新",
+        "body": [
+          "以液相沉积引入微量高价铌，经低温退火形成非晶 Li–Nb–O 表面层。",
+          "利用非晶界面同时考虑表面保护、锂离子传输与异质结构的晶格失配。"
+        ]
+      },
+      {
+        "heading": "关键结论",
+        "body": [
+          "作者报告该表面层减少副反应与过渡金属溶解，改善锂离子扩散，并有助于维持结构完整性。",
+          "改性材料在 0.1 C 下容量为 284.7 mAh/g，1 C 循环 300 次后容量保持率超过 95.4%；跨研究比较需核对电压窗口、电极载量及电池条件。",
+          "循环性能改善不等同于已证明全电池能量保持或工业放大效果。"
+        ]
+      },
+      {
+        "heading": "为什么值得读",
+        "body": [
+          "富锂层状正极容易出现界面退化和电压衰减，这项研究提供了利用非晶含锂表层进行界面设计的实例。",
+          "它可与此前归档的晶面调控或硼酸盐表面层研究对照，思考保护与传输的平衡。"
+        ]
+      },
+      {
+        "heading": "后续启发",
+        "body": [
+          "应分别考察包覆层厚度、局部化学组成与锂传输阻力，避免只以容量保持率评估。",
+          "进一步验证高面载量、石墨全电池、电压衰减及生产成本，确认材料级收益是否可转化。"
+        ]
+      },
+      {
+        "heading": "值得思考的问题",
+        "body": [
+          "非晶层的厚度、连续性和 Li/Nb 比如何影响界面阻抗？",
+          "性能改善分别来自抑制溶解、改善传输还是减轻结构失配？",
+          "长期高压循环后表层是否发生结晶或化学重构？",
+          "液相沉积工艺能否在大批量颗粒上均匀且经济地复现？"
+        ]
+      }
+    ]
   }
 ]
